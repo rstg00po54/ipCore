@@ -1,0 +1,51 @@
+$date
+	Sat Sep 11 15:02:41 2021
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module encoder_te $end
+$var wire 4 ! binary_out [3:0] $end
+$var reg 1 " enable $end
+$var reg 16 # encoder_in [15:0] $end
+$scope module en $end
+$var wire 1 " enable $end
+$var wire 16 $ encoder_in [15:0] $end
+$var reg 4 % binary_out [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b0 %
+bx $
+bx #
+0"
+b0 !
+$end
+#5
+1"
+#10
+b10 !
+b10 %
+b100 #
+b100 $
+#16
+b110 !
+b110 %
+b1000000 #
+b1000000 $
+#23
+b1010 !
+b1010 %
+b10000000000 #
+b10000000000 $
+#31
+b1100 !
+b1100 %
+b1000000000000 #
+b1000000000000 $
+#51

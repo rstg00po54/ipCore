@@ -1,0 +1,3 @@
+Compatible software commit hashes:
+  https://github.com/riscv/riscv-tools/tree/25bb7e1305d9220dddfbded12c087e8f1372b952
+  https://github.com/riscv/riscv-tests/tree/af832bf8fd7ed43631e1d1ceb66b10027419a4e6
